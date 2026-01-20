@@ -1,0 +1,95 @@
+.homeHero {
+  width: 100%;
+  padding: 5rem 0;
+}
+
+.homeHeroContainer {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  min-height: 60vh;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.homeHeroContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.homeHeroTitle {
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  background: linear-gradient(90deg, #3752a4, #d31087);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.homeHeroSubtitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #1e6fb8;
+  margin-bottom: 0.25rem;
+}
+
+.homeHeroDescription {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  max-width: 32rem;
+}
+
+.homeHeroImageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  perspective: 25rem;
+}
+
+.homeHeroImage {
+  width: auto;
+  max-width: 26rem;
+  max-height: 50vh;
+  height: auto;
+  object-fit: contain;
+}
+
+.homeHeroFlip {
+  animation: homeHeroFlip 3s ease-in-out infinite alternate;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+@keyframes homeHeroFlip {
+  from {
+    transform: perspective(25rem) scaleX(1);
+  }
+  to {
+    transform: perspective(25rem) scaleX(-1);
+  }
+}
+
+@media (max-width: 56rem) {
+  .homeHeroContainer {
+    grid-template-columns: 1fr;
+  }
+  .homeHeroTitle {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  .homeHeroSubtitle {
+    font-size: 1rem;
+    text-align: center;
+  }
+  .homeHero {
+    width: 100%;
+    padding: 1.5rem 0;
+  }
+}
