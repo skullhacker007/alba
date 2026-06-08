@@ -1,5 +1,6 @@
 import Image from "next/image";
 import styles from "./HeroSection.module.css";
+import Link from "next/link";
 
 const HeroSection = () => {
   return (
@@ -9,14 +10,20 @@ const HeroSection = () => {
         <div className={styles.homeHeroContent}>
           <h1 className={styles.homeHeroTitle}>ALBA LIFE SCIENCES</h1>
           <h2 className={styles.homeHeroSubtitle}>
-            Pharma Industry / Bio-tech Industry
+            Healthcare Innovation. Pharmacy Excellence. Operational Growth.
           </h2>
           <p className={styles.homeHeroDescription}>
-            We are providing end-to-end Clinical Development & Project
-            implementation services to Life Sciences and Healthcare industry. We
-            are expert in providing comprehensive, integrated Clinical Research
-            support and lifecycle management services.
+            Alba Life Sciences partners with healthcare organizations,
+            pharmacies, and life sciences companies to improve patient access,
+            optimize healthcare operations, strengthen pharmacy programs, and
+            deliver sustainable growth through innovative solutions, strategic
+            partnerships, and tailored services designed to enhance efficiency,
+            performance, and long-term success.
           </p>
+          <Link href="/pharmacy-operations" className={styles.careersButton}>
+            Explore Pharmacy & 340B Services
+            <span className={styles.arrow}>→</span>
+          </Link>
         </div>
 
         {/* Right */}

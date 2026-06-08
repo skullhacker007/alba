@@ -17,7 +17,7 @@
 .homeHeroContent {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  align-items: flex-start;
 }
 
 .homeHeroTitle {
@@ -32,7 +32,7 @@
 }
 
 .homeHeroSubtitle {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 500;
   color: #1e6fb8;
   margin-bottom: 0.25rem;
@@ -42,7 +42,7 @@
   font-size: 1rem;
   line-height: 1.7;
   color: #444;
-  max-width: 32rem;
+  max-width: 35rem;
 }
 
 .homeHeroImageWrapper {
@@ -66,7 +66,43 @@
   transform-style: preserve-3d;
   backface-visibility: hidden;
 }
+.careersButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
 
+.careersButton:hover {
+  background-color: #1e40af;
+  transform: translateY(-0.125rem);
+}
+
+.careersButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.arrow {
+  transition: transform 0.2s ease;
+}
+
+.careersButton:hover .arrow {
+  transform: translateX(4px);
+}
 @keyframes homeHeroFlip {
   from {
     transform: perspective(25rem) scaleX(1);

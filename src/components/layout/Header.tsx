@@ -20,7 +20,6 @@ export default function Header() {
           <Link href="/">Home</Link>
           <Link href="#about">About</Link>
           <Link href="#services">Services</Link>
-          <Link href="#careers">Careers</Link>
           <Link href="#contact">Contact</Link>
         </nav>
 
@@ -45,9 +44,6 @@ export default function Header() {
         </Link>
         <Link href="#services" onClick={() => setOpen(false)}>
           Services
-        </Link>
-        <Link href="#careers" onClick={() => setOpen(false)}>
-          Careers
         </Link>
         <Link href="#contact" onClick={() => setOpen(false)}>
           Contact

@@ -8,7 +8,14 @@ const AboutSection = () => {
         <header className={styles.aboutHeader}>
           <h2 className={styles.aboutTitle}>About Us</h2>
         </header>
-
+        <div>
+          <p className={styles.aboutDescription}>
+            Alba Life Sciences is a healthcare consulting and operational
+            services company dedicated to helping healthcare organizations
+            improve patient outcomes, optimize pharmacy operations, and
+            strengthen healthcare delivery systems.
+          </p>
+        </div>
         <div className={styles.aboutLayout}>
           <div className={styles.aboutVisual}>
             <div className={styles.aboutMainImage}>

@@ -2,40 +2,40 @@ import styles from "./ServicesSection.module.css";
 
 const services = [
   {
+    title: "Pharmacy Management Services",
+    icon: "💊",
+    summary:
+      "In-house pharmacy development, retail operations support, specialty pharmacy programs, medication adherence initiatives.",
+  },
+  {
+    title: "340B Advisory Services",
+    icon: "📋",
+    summary:
+      "Helping covered entities evaluate, implement, and optimize pharmacy strategies that improve medication access and performance.",
+  },
+  {
+    title: "Contract Pharmacy Development",
+    icon: "🤝",
+    summary:
+      "Supporting healthcare organizations and independent pharmacies in building sustainable contract pharmacy relationships.",
+  },
+  {
+    title: "Credentialing & Enrollment",
+    icon: "📝",
+    summary:
+      "PBM credentialing, Medicare and Medicaid enrollment, commercial payer enrollment, and network participation support.",
+  },
+  {
+    title: "Healthcare Technology Solutions",
+    icon: "💻",
+    summary:
+      "Pharmacy software evaluation, EHR integration, reporting and analytics, workflow automation, and cybersecurity planning.",
+  },
+  {
     title: "Clinical Data Management",
     icon: "📊",
     summary:
       "Structured and compliant management of clinical trial data ensuring accuracy, integrity, and regulatory readiness.",
-  },
-  {
-    title: "Pharmacovigilance",
-    icon: "🛡️",
-    summary:
-      "End-to-end drug safety monitoring to identify, assess, and mitigate risks across product lifecycles.",
-  },
-  {
-    title: "Application Development",
-    icon: "💻",
-    summary:
-      "Purpose-built healthcare applications supporting clinical operations, data workflows, and digital transformation.",
-  },
-  {
-    title: "Validation Services",
-    icon: "✔️",
-    summary:
-      "Regulatory-compliant validation services delivering audit-ready and reliable clinical systems.",
-  },
-  {
-    title: "Professional Services",
-    icon: "🎯",
-    summary:
-      "Expert clinical and regulatory support across strategy, execution, and product lifecycle management.",
-  },
-  {
-    title: "Consulting Services",
-    icon: "📈",
-    summary:
-      "Strategic consulting to navigate regulatory complexity and optimize clinical research outcomes.",
   },
 ];
 
